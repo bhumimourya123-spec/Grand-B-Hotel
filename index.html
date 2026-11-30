@@ -1,0 +1,1498 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand B Hotel | Luxury Stay, Dining & Events</title>
+<meta name="description" content="Discover Grand B Hotel, The Junction Restaurant, Chai Bar, premium rooms, dining and events.">
+
+<style>
+:root {
+  --navy: #0b1f3a;
+  --navy2: #142d50;
+  --gold: #c6a96c;
+  --white: #ffffff;
+  --light: #f5f7fa;
+  --text: #182235;
+  --muted: #697586;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: min(1180px, 92%);
+  margin: auto;
+}
+
+.section {
+  padding: 85px 0;
+}
+
+.section-light {
+  background: var(--light);
+}
+
+.section-dark {
+  background: var(--navy);
+  color: white;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading span {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.section-heading h2 {
+  font-size: clamp(30px, 4vw, 45px);
+  margin: 10px 0;
+  color: var(--navy);
+}
+
+.section-dark .section-heading h2 {
+  color: white;
+}
+
+.section-heading p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: auto;
+}
+
+.section-dark .section-heading p {
+  color: #d3dce8;
+}
+
+/* HEADER */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: white;
+  box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+
+.navbar {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.brand-text strong {
+  display: block;
+  color: var(--navy);
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.brand-text small {
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-cta {
+  background: var(--navy);
+  color: white !important;
+  padding: 11px 18px;
+  border-radius: 3px;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: var(--navy);
+  color: white;
+  font-size: 25px;
+  width: 43px;
+  height: 43px;
+  border-radius: 5px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 630px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(7,20,40,.88), rgba(7,20,40,.42)),
+    url("images/hotel-exterior.jpg") center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 720px;
+  padding: 90px 0;
+}
+
+.hero-label {
+  color: var(--gold);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.hero h1 em {
+  color: var(--gold);
+  font-style: normal;
+}
+
+.hero p {
+  max-width: 580px;
+  color: #e4eaf2;
+  font-size: 17px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 23px;
+  border: 1px solid var(--gold);
+  font-weight: 700;
+  border-radius: 3px;
+  transition: .25s;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-outline {
+  color: white;
+  background: transparent;
+}
+
+.btn-navy {
+  background: var(--navy);
+  color: white;
+  border-color: var(--navy);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: .9;
+}
+
+/* INTRO */
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.intro-image img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.intro-content .eyebrow {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.intro-content h2 {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  color: var(--navy);
+  margin: 15px 0;
+}
+
+.intro-content p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+/* FEATURE CARDS */
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(11,31,58,.08);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 25px;
+}
+
+.card-body h3 {
+  color: var(--navy);
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.card-link {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* ROOMS */
+
+.room-card img {
+  height: 260px;
+}
+
+.room-card .card-body {
+  padding: 23px;
+}
+
+.room-card ul {
+  list-style: none;
+  color: var(--muted);
+  margin: 15px 0;
+}
+
+.room-card li {
+  padding: 4px 0;
+}
+
+.room-card li::before {
+  content: "✓ ";
+  color: var(--gold);
+  font-weight: bold;
+}
+
+/* BANQUET */
+
+.banquet-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.banquet-grid img {
+  height: 430px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.banquet-content h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  margin: 12px 0;
+  color: var(--navy);
+}
+
+.banquet-content p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+/* RESTAURANT */
+
+.restaurant-section {
+  background: var(--navy);
+  color: white;
+}
+
+.restaurant-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.restaurant-image img {
+  height: 450px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.restaurant-content .restaurant-logo {
+  width: 150px;
+  height: 120px;
+  object-fit: contain;
+  background: white;
+  padding: 8px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.restaurant-content h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  margin: 10px 0;
+}
+
+.restaurant-content p {
+  color: #d3dce8;
+  margin-bottom: 20px;
+}
+
+.restaurant-content .eyebrow {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+/* CHAI BAR */
+
+.chai-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.chai-grid img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.chai-content h2 {
+  font-family: Georgia, serif;
+  color: var(--navy);
+  font-size: 42px;
+  margin: 10px 0;
+}
+
+.chai-content p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+/* MENU */
+
+.menu-section {
+  background: var(--light);
+}
+
+.menu-tools {
+  max-width: 900px;
+  margin: auto;
+}
+
+.menu-search {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d7dee7;
+  border-radius: 4px;
+  margin-bottom: 22px;
+  font-size: 15px;
+}
+
+.menu-filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.filter-btn {
+  padding: 9px 18px;
+  border: 1px solid var(--navy);
+  background: white;
+  color: var(--navy);
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--navy);
+  color: white;
+}
+
+.menu-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.menu-item {
+  background: white;
+  padding: 20px;
+  border-radius: 4px;
+  border: 1px solid #e4e9ef;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.menu-item h4 {
+  color: var(--navy);
+  font-size: 16px;
+}
+
+.menu-item p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.menu-price {
+  color: var(--gold);
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.menu-empty {
+  grid-column: 1 / -1;
+  background: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 5px;
+  color: var(--muted);
+}
+
+.menu-note {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* GALLERY */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.gallery-grid img:hover {
+  opacity: .85;
+  transform: scale(1.01);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0,0,0,.92);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.lightbox img {
+  max-width: 95%;
+  max-height: 85vh;
+  object-fit: contain;
+}
+
+.lightbox-close {
+  position: absolute;
+  right: 25px;
+  top: 20px;
+  color: white;
+  background: transparent;
+  border: 0;
+  font-size: 35px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.contact-info {
+  background: var(--navy);
+  color: white;
+  padding: 35px;
+  border-radius: 5px;
+}
+
+.contact-info h3 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  color: #d3dce8;
+  margin-bottom: 16px;
+}
+
+.contact-info strong {
+  color: var(--gold);
+}
+
+.contact-form {
+  background: white;
+  padding: 30px;
+  box-shadow: 0 8px 30px rgba(11,31,58,.08);
+  border-radius: 5px;
+}
+
+.contact-form h3 {
+  color: var(--navy);
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+  border: 1px solid #d7dee7;
+  border-radius: 3px;
+  font-family: inherit;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+}
+
+.form-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #07162b;
+  color: white;
+  padding: 55px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 35px;
+  margin-bottom: 35px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.footer-brand img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  background: white;
+  border-radius: 50%;
+}
+
+footer h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+footer p,
+footer a {
+  color: #d3dce8;
+  font-size: 14px;
+}
+
+footer a:hover {
+  color: var(--gold);
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.copyright {
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,.15);
+  padding-top: 20px;
+  font-size: 13px;
+  color: #aab8c9;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 999;
+  background: #168b55;
+  color: white;
+  border-radius: 50px;
+  padding: 14px 19px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.2);
+  font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .navbar {
+    min-height: 72px;
+  }
+
+  .brand img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .brand-text strong {
+    font-size: 17px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: white;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,.1);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .hero {
+    min-height: 530px;
+  }
+
+  .hero-content {
+    padding: 70px 0;
+  }
+
+  .intro-grid,
+  .banquet-grid,
+  .restaurant-grid,
+  .chai-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-image img,
+  .banquet-grid img,
+  .restaurant-image img,
+  .chai-grid img {
+    height: 300px;
+  }
+
+  .intro-content h2,
+  .banquet-content h2,
+  .restaurant-content h2,
+  .chai-content h2 {
+    font-size: 32px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-list {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid img {
+    height: 180px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 430px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container navbar">
+    <a href="#home" class="brand">
+      <img src="images/grand-b-logo.png" alt="Grand B Hotel Logo">
+      <div class="brand-text">
+        <strong>GRAND B HOTEL</strong>
+        <small>HOSPITALITY & ELEGANCE</small>
+      </div>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#banquet">Banquet</a>
+      <a href="#restaurant">Restaurant</a>
+      <a href="#chai">Chai Bar</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact" class="nav-cta">Enquire Now</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-content">
+    <span class="hero-label">Welcome to Grand B Hotel</span>
+    <h1>A Stay to Remember.<br><em>An Experience to Cherish.</em></h1>
+    <p>
+      Discover comfort, hospitality, memorable dining and beautiful
+      celebrations—all at one destination.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#rooms" class="btn btn-gold">Explore Our Rooms</a>
+      <a href="#restaurant" class="btn btn-outline">Discover Dining</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container intro-grid">
+    <div class="intro-image">
+      <img src="images/hotel-lobby.jpg" alt="Grand B Hotel Lobby">
+    </div>
+
+    <div class="intro-content">
+      <span class="eyebrow">WELCOME TO GRAND B</span>
+      <h2>Comfort, Hospitality & Memorable Moments</h2>
+      <p>
+        Welcome to Grand B Hotel, a destination for comfortable stays,
+        delightful dining and special celebrations.
+      </p>
+      <p>
+        Whether you are visiting for a relaxing stay, enjoying a meal
+        with family or planning a celebration, discover hospitality
+        designed to make every visit memorable.
+      </p>
+      <a href="#contact" class="btn btn-navy">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section class="section section-light" id="rooms">
+  <div class="container">
+    <div class="section-heading">
+      <span>Stay With Us</span>
+      <h2>Rooms & Accommodation</h2>
+      <p>Explore our accommodation options and enquire about your stay.</p>
+    </div>
+
+    <div class="cards-grid">
+      <article class="card room-card">
+        <img src="images/room-1.jpg" alt="Hotel room one">
+        <div class="card-body">
+          <h3>Room Category 1</h3>
+          <p>Comfortable accommodation for your stay.</p>
+          <ul>
+            <li>Room details to be confirmed</li>
+            <li>Amenities to be confirmed</li>
+          </ul>
+          <a href="#contact" class="btn btn-navy">Enquire About This Room</a>
+        </div>
+      </article>
+
+      <article class="card room-card">
+        <img src="images/room-2.jpg" alt="Hotel room two">
+        <div class="card-body">
+          <h3>Room Category 2</h3>
+          <p>Enjoy a relaxing and welcoming stay.</p>
+          <ul>
+            <li>Room details to be confirmed</li>
+            <li>Amenities to be confirmed</li>
+          </ul>
+          <a href="#contact" class="btn btn-navy">Enquire About This Room</a>
+        </div>
+      </article>
+
+      <article class="card room-card">
+        <img src="images/room-3.jpg" alt="Hotel room three">
+        <div class="card-body">
+          <h3>Room Category 3</h3>
+          <p>Discover comfort for your visit.</p>
+          <ul>
+            <li>Room details to be confirmed</li>
+            <li>Amenities to be confirmed</li>
+          </ul>
+          <a href="#contact" class="btn btn-navy">Enquire About This Room</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BANQUET -->
+<section class="section" id="banquet">
+  <div class="container banquet-grid">
+    <img src="images/banquet-hall.jpg" alt="Grand B Hotel Banquet Hall">
+
+    <div class="banquet-content">
+      <span class="eyebrow" style="color:var(--gold)">CELEBRATE WITH US</span>
+      <h2>Make Every Occasion Special</h2>
+      <p>
+        From family celebrations and birthdays to weddings and corporate
+        gatherings, our banquet space is designed for memorable occasions.
+      </p>
+      <p>
+        Contact our team to discuss your event, arrangements and requirements.
+      </p>
+      <a href="#contact" class="btn btn-navy">Banquet Enquiry</a>
+    </div>
+  </div>
+</section>
+
+<!-- RESTAURANT -->
+<section class="section restaurant-section" id="restaurant">
+  <div class="container restaurant-grid">
+    <div class="restaurant-image">
+      <img src="images/restaurant-interior.jpg" alt="The Junction Restaurant">
+    </div>
+
+    <div class="restaurant-content">
+      <img class="restaurant-logo" src="images/junction-logo.png" alt="The Junction Restaurant Logo">
+      <span class="eyebrow">A DINING DESTINATION</span>
+      <h2>The Junction Restaurant</h2>
+      <p>
+        Come together over delicious food and memorable dining.
+        Discover The Junction Restaurant at Grand B Hotel.
+      </p>
+      <p>
+        Explore our menu and contact us for dining enquiries.
+      </p>
+      <a href="#menu" class="btn btn-gold">Explore Our Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- CHAI BAR -->
+<section class="section section-light" id="chai">
+  <div class="container chai-grid">
+    <img src="images/chai-bar.jpg" alt="Chai Bar">
+
+    <div class="chai-content">
+      <span style="color:var(--gold);letter-spacing:3px;font-size:12px">A LITTLE BREAK, A LOT OF COMFORT</span>
+      <h2>Welcome to Chai Bar</h2>
+      <p>
+        Your place for chai, coffee, snacks and relaxed conversations.
+        Take a break and enjoy a casual experience at Chai Bar.
+      </p>
+      <p>
+        Product offerings, prices and timings can be updated here.
+      </p>
+      <a href="#menu" class="btn btn-navy">Explore Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="section menu-section" id="menu">
+  <div class="container">
+    <div class="section-heading">
+      <span>Discover Our Menu</span>
+      <h2>Food & Beverages</h2>
+      <p>Explore the menu at The Junction Restaurant and Chai Bar.</p>
+    </div>
+
+    <div class="menu-tools">
+      <input
+        type="search"
+        class="menu-search"
+        id="menuSearch"
+        placeholder="Search menu items..."
+        aria-label="Search menu items"
+      >
+
+      <div class="menu-filters" id="menuFilters"></div>
+
+      <div class="menu-list" id="menuList"></div>
+
+      <p class="menu-note">
+        Menu items and prices will be updated using the official menu.
+        Please contact us for current availability.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-heading">
+      <span>Explore Grand B</span>
+      <h2>Our Gallery</h2>
+      <p>Explore the spaces, ambience and experiences of Grand B Hotel.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <img src="images/hotel-exterior.jpg" alt="Hotel exterior" class="gallery-image">
+      <img src="images/hotel-lobby.jpg" alt="Hotel lobby" class="gallery-image">
+      <img src="images/room-1.jpg" alt="Hotel room" class="gallery-image">
+      <img src="images/room-2.jpg" alt="Room interior" class="gallery-image">
+      <img src="images/banquet-hall.jpg" alt="Banquet hall" class="gallery-image">
+      <img src="images/restaurant-interior.jpg" alt="Restaurant" class="gallery-image">
+      <img src="images/chai-bar.jpg" alt="Chai Bar" class="gallery-image">
+      <img src="images/gallery-1.jpg" alt="Hotel gallery image" class="gallery-image">
+      <img src="images/gallery-2.jpg" alt="Hotel gallery image" class="gallery-image">
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+  <img src="" alt="Gallery preview" id="lightboxImage">
+</div>
+
+<!-- CONTACT -->
+<section class="section section-light" id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <span>Get In Touch</span>
+      <h2>Contact & Enquiries</h2>
+      <p>Contact us for room reservations, dining or event enquiries.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Grand B Hotel</h3>
+
+        <p><strong>Address</strong><br>
+        YOUR HOTEL ADDRESS HERE</p>
+
+        <p><strong>Phone</strong><br>
+        YOUR PHONE NUMBER HERE</p>
+
+        <p><strong>Email</strong><br>
+        YOUR EMAIL HERE</p>
+
+        <p><strong>Restaurant</strong><br>
+        The Junction Restaurant</p>
+
+        <p><strong>Dining</strong><br>
+        Chai Bar</p>
+
+        <a href="#" class="btn btn-gold" id="mapButton" target="_blank" rel="noopener">
+          Get Directions
+        </a>
+      </div>
+
+      <form class="contact-form" id="enquiryForm">
+        <h3>Send an Enquiry</h3>
+
+        <input type="text" name="name" placeholder="Your Name" required>
+
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+
+        <input type="email" name="email" placeholder="Email Address">
+
+        <select name="type" required>
+          <option value="">Select Enquiry Type</option>
+          <option>Room Reservation</option>
+          <option>Banquet / Event</option>
+          <option>Restaurant</option>
+          <option>Chai Bar</option>
+          <option>General Enquiry</option>
+        </select>
+
+        <textarea name="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="btn btn-navy">Send Enquiry via WhatsApp</button>
+
+        <p class="form-note">
+          Your enquiry will open in WhatsApp for you to send.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+
+      <div>
+        <div class="footer-brand">
+          <img src="images/grand-b-logo.png" alt="Grand B Hotel">
+          <div>
+            <strong style="font-size:20px">GRAND B HOTEL</strong>
+            <p>Hospitality & Elegance</p>
+          </div>
+        </div>
+        <p>
+          A destination for comfortable stays, memorable dining
+          and special celebrations.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <div class="footer-links">
+          <a href="#about">About Us</a>
+          <a href="#rooms">Rooms</a>
+          <a href="#banquet">Banquet</a>
+          <a href="#restaurant">Restaurant</a>
+          <a href="#chai">Chai Bar</a>
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>YOUR HOTEL ADDRESS</p>
+        <p>Phone: YOUR PHONE NUMBER</p>
+        <p>Email: YOUR EMAIL ADDRESS</p>
+        <p>Restaurant: The Junction Restaurant</p>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> Grand B Hotel. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="#" class="whatsapp-float" id="whatsappFloat" target="_blank" rel="noopener">
+  WhatsApp Enquiry
+</a>
+
+<script>
+
+/* ============================================
+   EDIT BUSINESS DETAILS HERE
+============================================ */
+
+const HOTEL_PHONE = "REPLACE_WITH_PHONE_NUMBER";
+const WHATSAPP_NUMBER = "REPLACE_WITH_WHATSAPP_NUMBER";
+const HOTEL_EMAIL = "REPLACE_WITH_EMAIL";
+const GOOGLE_MAPS_LINK = "REPLACE_WITH_GOOGLE_MAPS_LINK";
+
+/*
+WhatsApp number format:
+Country code + number, without +, spaces or dashes.
+Example format for India: 91XXXXXXXXXX
+Replace the example above with the actual number.
+*/
+
+/* ============================================
+   MENU DATA
+Add real menu items and prices here after
+checking the official menu photographs.
+============================================ */
+
+const menuCategories = [
+  "All",
+  "Starters",
+  "Soups",
+  "Main Course",
+  "Indian",
+  "Chinese",
+  "Rice",
+  "Breads",
+  "Snacks",
+  "Beverages",
+  "Desserts"
+];
+
+/*
+Example of adding an item:
+
+{
+  name: "Item Name",
+  category: "Starters",
+  description: "",
+  price: 0
+}
+
+Replace the sample name and 0 with the real
+menu name and price. Do not leave examples
+as actual menu items.
+*/
+
+const menuItems = [];
+
+/* ============================================
+   MENU FILTERS AND SEARCH
+============================================ */
+
+let activeCategory = "All";
+
+const menuFilters = document.getElementById("menuFilters");
+const menuList = document.getElementById("menuList");
+const menuSearch = document.getElementById("menuSearch");
+
+function createFilters() {
+  menuFilters.innerHTML = "";
+
+  menuCategories.forEach(category => {
+    const button = document.createElement("button");
+
+    button.className =
+      "filter-btn" + (category === activeCategory ? " active" : "");
+
+    button.textContent = category;
+
+    button.addEventListener("click", () => {
+      activeCategory = category;
+      createFilters();
+      renderMenu();
+    });
+
+    menuFilters.appendChild(button);
+  });
+}
+
+function renderMenu() {
+  const searchTerm = menuSearch.value.toLowerCase().trim();
+
+  const filteredItems = menuItems.filter(item => {
+    const categoryMatch =
+      activeCategory === "All" || item.category === activeCategory;
+
+    const searchMatch =
+      item.name.toLowerCase().includes(searchTerm) ||
+      (item.description || "").toLowerCase().includes(searchTerm);
+
+    return categoryMatch && searchMatch;
+  });
+
+  menuList.innerHTML = "";
+
+  if (filteredItems.length === 0) {
+    menuList.innerHTML = `
+      <div class="menu-empty">
+        <h3>Menu Coming Soon</h3>
+        <p>
+          Our complete menu with verified item names and prices
+          will be added here.
+        </p>
+      </div>
+    `;
+    return;
+  }
+
+  filteredItems.forEach(item => {
+    const card = document.createElement("article");
+    card.className = "menu-item";
+
+    card.innerHTML = `
+      <div>
+        <h4></h4>
+        <p></p>
+      </div>
+      <span class="menu-price"></span>
+    `;
+
+    card.querySelector("h4").textContent = item.name;
+    card.querySelector("p").textContent = item.description || "";
+    card.querySelector(".menu-price").textContent = "₹" + item.price;
+
+    menuList.appendChild(card);
+  });
+}
+
+menuSearch.addEventListener("input", renderMenu);
+
+createFilters();
+renderMenu();
+
+/* ============================================
+   MOBILE NAVIGATION
+============================================ */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+  menuToggle.textContent = navLinks.classList.contains("open") ? "×" : "☰";
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuToggle.textContent = "☰";
+  });
+});
+
+/* ============================================
+   WHATSAPP CONTACT LINKS
+============================================ */
+
+function getWhatsAppLink(message) {
+  if (
+    WHATSAPP_NUMBER.includes("REPLACE") ||
+    WHATSAPP_NUMBER.trim() === ""
+  ) {
+    return "#contact";
+  }
+
+  return "https://wa.me/" +
+    WHATSAPP_NUMBER +
+    "?text=" +
+    encodeURIComponent(message);
+}
+
+document.getElementById("whatsappFloat").href =
+  getWhatsAppLink("Hello Grand B Hotel, I would like to make an enquiry.");
+
+document.getElementById("mapButton").href = GOOGLE_MAPS_LINK;
+
+/* ============================================
+   CONTACT FORM
+============================================ */
+
+document.getElementById("enquiryForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const formData = new FormData(this);
+
+  const name = formData.get("name");
+  const phone = formData.get("phone");
+  const email = formData.get("email");
+  const type = formData.get("type");
+  const message = formData.get("message");
+
+  const enquiry =
+    "Hello Grand B Hotel!" +
+    "\nName: " + name +
+    "\nPhone: " + phone +
+    "\nEmail: " + email +
+    "\nEnquiry: " + type +
+    "\nMessage: " + message;
+
+  if (
+    WHATSAPP_NUMBER.includes("REPLACE") ||
+    WHATSAPP_NUMBER.trim() === ""
+  ) {
+    alert("Please add the hotel's WhatsApp number in the website code first.");
+    return;
+  }
+
+  window.open(getWhatsAppLink(enquiry), "_blank");
+});
+
+/* ============================================
+   GALLERY LIGHTBOX
+============================================ */
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+
+document.querySelectorAll(".gallery-image").forEach(image => {
+  image.addEventListener("click", () => {
+    lightboxImage.src = image.src;
+    lightboxImage.alt = image.alt;
+    lightbox.style.display = "flex";
+  });
+});
+
+document.getElementById("lightboxClose").addEventListener("click", () => {
+  lightbox.style.display = "none";
+});
+
+lightbox.addEventListener("click", event => {
+  if (event.target === lightbox) {
+    lightbox.style.display = "none";
+  }
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    lightbox.style.display = "none";
+  }
+});
+
+/* ============================================
+   FOOTER YEAR
+============================================ */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
